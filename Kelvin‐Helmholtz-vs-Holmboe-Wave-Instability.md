@@ -29,3 +29,14 @@ Simple shear simulation setups on this page are initialised with a tanh profile 
 | $\delta u$   | 0.5  | 0.0345 |
 | $\delta\rho$ | 10   | 10     |
 </details>
+
+<summary>
+ Diagnosing the mode
+</summary>
+<details>
+
+### Eigenfunctions from Linear Stability Analysis
+
+Following the method of [Zhu et al., 2024](https://doi.org/10.1017/jfm.2024.96), there are structural differences in the eigenfunctions of different unstable modes:
+
+</details>
