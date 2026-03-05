@@ -1,5 +1,4 @@
-# Instabilities 
-## The Holmboe Wave Instability (HWI)
+# The Holmboe Wave Instability (HWI)
 In HWI, we see fluid wisped away from the stratified interface. It is described as a continuous ``slow burn'' instability:
 
 
@@ -7,12 +6,13 @@ https://github.com/user-attachments/assets/aa1e9ae2-8f18-490c-ab5c-f663eb9b728f
 
 ***
 
-## Kelvin-Helmholtz Instability (KHI)
-The more familiar KHI sees the entire stratified layer overturn under the influence of shear. 
+# Kelvin-Helmholtz Instability (KHI)
+The more familiar KHI sees the entire stratified layer overturn under the influence of shear, and is ``flaring'' and episodic.
+
 *** 
 
 # Mechanisms
-![alt](url)
+<img width="1804" height="1315" alt="ShearSchematics" src="https://github.com/user-attachments/assets/61dbd5ee-b570-4007-ba6f-117045ead93f" />
 
 
 <summary>
