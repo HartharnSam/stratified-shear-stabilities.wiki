@@ -12,7 +12,7 @@ The more familiar KHI sees the entire stratified layer overturn under the influe
 *** 
 
 # Mechanisms
-<img width="1804" height="1315" alt="ShearSchematics" src="https://github.com/user-attachments/assets/61dbd5ee-b570-4007-ba6f-117045ead93f" />
+<img width="1204" height="715" alt="ShearSchematics" src="https://github.com/user-attachments/assets/61dbd5ee-b570-4007-ba6f-117045ead93f" />
 
 
 <summary>
