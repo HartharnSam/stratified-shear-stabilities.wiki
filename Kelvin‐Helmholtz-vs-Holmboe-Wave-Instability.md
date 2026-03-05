@@ -17,15 +17,15 @@ The more familiar KHI
     Simulation setup
 </summary>
 <details>
-Simulation setups are initialised with a tanh profile in both horizontal velocity and density. Key parameters are below, with total domain depth H, depths of shear and stratified layers z_u and z_{\rho} respectively, and layer thicknesses h_u and h_{\rho} and differences \delta u and \delta\rho. Depths all in m, speeds m/s, densities in kg/m^3. Physical constants are g = 9.81, viscosity = 10^{-6}, diffusivity = 1.43x10^{-7}. 
+Simulation setups are initialised with a tanh profile in both horizontal velocity and density. Key parameters are below, with total domain depth H, depths of shear and stratified layers $z_u$ and $z_{\rho}$ respectively, and layer thicknesses $h_u$ and $h_{\rho}$ and differences $\delta u$ and $\delta\rho$. Depths all in m, speeds m/s, densities in kg/m$^3$. Physical constants are $g = 9.81$, viscosity = $10^{-6}$, diffusivity = $1.43x10^{-7}$. 
 
-|            | HWI  | KHI    |
-|------------|------|--------|
-| H          | 0.3  | 0.3    |
-| z_u        | 0.15 | 0.15   |
-| z_{\rho}   | 0.15 | 0.15   |
-| h_u        | 0.15 | 0.02   |
-| h_{\rho}   | 0.02 | 0.02   |
-| \delta u   | 0.5  | 0.0345 |
-| \delta\rho | 10   | 10     |
+|              | HWI  | KHI    |
+|--------------|------|--------|
+| H            | 0.3  | 0.3    |
+| $z_u$        | 0.15 | 0.15   |
+| $z_{\rho}$   | 0.15 | 0.15   |
+| $h_u$        | 0.15 | 0.02   |
+| $h_{\rho}    | 0.02 | 0.02   |
+| $\delta u$   | 0.5  | 0.0345 |
+| $\delta\rho$ | 10   | 10     |
 </details>
