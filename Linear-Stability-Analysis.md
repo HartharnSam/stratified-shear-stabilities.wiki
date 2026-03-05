@@ -103,8 +103,8 @@ $\sigma$ is the exponential growth rate, and is linked to propagation speed. $\o
 
 
 ### Physical meaning of these solutions
-We'll go into how these solutions are obtained shortly, but first its worth explaining what they mean. The following is broadly based on [reconstruct_fields.m](https://github.com/HartharnSam/stratified-shear-stabilities/blob/main/reconstruct_fields).
-
+We'll go into how these solutions are obtained shortly, but first its worth explaining what they mean. The following is broadly based on [reconstruct_fields.m](https://github.com/HartharnSam/stratified-shear-stabilities/blob/main/reconstruct_fields). We get a field $F$ that is such that:
+$ F_{mean} + F' = F$, where F' is the expanded eigenfunction $\hat{F}$ (see 3.14). 
 
 ## A quick note on cyclical instability:
 A lot of instabilities induce a negative feedback, the transition to turbulence increases mixing, 
