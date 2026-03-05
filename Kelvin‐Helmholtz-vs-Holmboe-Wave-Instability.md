@@ -1,13 +1,31 @@
-## The Holmboe Wave Instability
+# Instabilities 
+## The Holmboe Wave Instability (HWI)
+In HWI, we see fluid wisped away from the stratified interface. It is described as a continuous ``slow burn'' instability:
+
+![alt](url)
 ***
 
-https://github.com/user-attachments/assets/fdfee58a-3959-47ff-ae15-7ee3d67823aa
+## Kelvin-Helmholtz Instability (KHI)
+The more familiar KHI 
+*** 
 
+# Mechanisms
+![alt](url)
 
 
 <summary>
     Simulation setup
 </summary>
 <details>
-  
+Simulation setups are initialised with a tanh profile in both horizontal velocity and density. Key parameters are below, with total domain depth H, depths of shear and stratified layers z_u and z_{\rho} respectively, and layer thicknesses h_u and h_{\rho} and differences \delta u and \delta\rho. Depths all in m, speeds m/s, densities in kg/m^3. Physical constants are g = 9.81, viscosity = 10^{-6}, diffusivity = 1.43x10^{-7}. 
+
+|            | HWI  | KHI    |
+|------------|------|--------|
+| H          | 0.3  | 0.3    |
+| z_u        | 0.15 | 0.15   |
+| z_{\rho}   | 0.15 | 0.15   |
+| h_u        | 0.15 | 0.02   |
+| h_{\rho}   | 0.02 | 0.02   |
+| \delta u   | 0.5  | 0.0345 |
+| \delta\rho | 10   | 10     |
 </details>
