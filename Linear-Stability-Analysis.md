@@ -103,7 +103,7 @@ $\sigma$ is the exponential growth rate, and is linked to propagation speed. $\o
 
 
 ### Physical meaning of these solutions
-We'll go into how these solutions are obtained shortly, but first its worth explaining what they mean. The following is broadly based on [reconstruct_fields.m](./reconstruct_fields.m).
+We'll go into how these solutions are obtained shortly, but first its worth explaining what they mean. The following is broadly based on [reconstruct_fields.m](https://github.com/HartharnSam/stratified-shear-stabilities/blob/main/reconstruct_fields).
 
 
 ## A quick note on cyclical instability:
