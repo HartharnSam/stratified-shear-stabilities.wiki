@@ -9,6 +9,8 @@ https://github.com/user-attachments/assets/aa1e9ae2-8f18-490c-ab5c-f663eb9b728f
 # Kelvin-Helmholtz Instability (KHI)
 The more familiar KHI sees the entire stratified layer overturn under the influence of shear, and is ``flaring'' and episodic.
 
+https://github.com/user-attachments/assets/e0a322f1-4ff3-440a-8226-0e3726dd11ec
+
 *** 
 
 # Mechanisms
