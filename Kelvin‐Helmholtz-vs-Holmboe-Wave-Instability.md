@@ -42,6 +42,6 @@ Simple shear simulation setups on this page are initialised with a tanh profile 
 ### Eigenfunctions from Linear Stability Analysis
 
 Following the method of [Zhu et al., 2024](https://doi.org/10.1017/jfm.2024.96), there are structural differences in the eigenfunctions of different unstable modes (upper plots show density eigenfunctions, lower plots showing horizontal velocity eigenfunctions):
-<img width="1000" height="285" alt="ExampleEigenFunctions" src="https://github.com/user-attachments/assets/07f0035e-cc16-42f9-bcfa-702b586ad635" >
+<img width="500" height="143" alt="ExampleEigenFunctions" src="https://github.com/user-attachments/assets/07f0035e-cc16-42f9-bcfa-702b586ad635" >
 
 </details>
