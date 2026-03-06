@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/e0a322f1-4ff3-440a-8226-0e3726dd11ec
 *** 
 
 # Mechanisms
-<img width="1204" height="335" alt="ShearSchematics" src="https://github.com/user-attachments/assets/61dbd5ee-b570-4007-ba6f-117045ead93f" />
+<img width="1204" height="715" alt="ShearSchematics" src="https://github.com/user-attachments/assets/61dbd5ee-b570-4007-ba6f-117045ead93f" />
 
 
 <summary>
@@ -42,6 +42,6 @@ Simple shear simulation setups on this page are initialised with a tanh profile 
 ### Eigenfunctions from Linear Stability Analysis
 
 Following the method of [Zhu et al., 2024](https://doi.org/10.1017/jfm.2024.96), there are structural differences in the eigenfunctions of different unstable modes (upper plots show density eigenfunctions, lower plots showing horizontal velocity eigenfunctions):
-<img width="2393" height="819" alt="ExampleEigenFunctions" src="https://github.com/user-attachments/assets/07f0035e-cc16-42f9-bcfa-702b586ad635" />
+<img width="1920" height="550" alt="ExampleEigenFunctions" src="https://github.com/user-attachments/assets/07f0035e-cc16-42f9-bcfa-702b586ad635" />
 
 </details>
