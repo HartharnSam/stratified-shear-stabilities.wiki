@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/e0a322f1-4ff3-440a-8226-0e3726dd11ec
 *** 
 
 # Mechanisms
-<img width="1204" height="715" alt="ShearSchematics" src="https://github.com/user-attachments/assets/61dbd5ee-b570-4007-ba6f-117045ead93f" />
+<img max-width="1204" max-height="715" alt="ShearSchematics" src="https://github.com/user-attachments/assets/61dbd5ee-b570-4007-ba6f-117045ead93f" />
 
 
 <summary>
