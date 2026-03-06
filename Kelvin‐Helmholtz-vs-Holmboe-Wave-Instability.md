@@ -1,4 +1,4 @@
-# The Holmboe Wave Instability (HWI)
+# Holmboe Wave Instability (HWI)
 In HWI, we see fluid wisped away from the stratified interface. It is described as a continuous ``slow burn'' instability:
 
 
